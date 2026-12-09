@@ -1,0 +1,51 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+    line-height: 1.6;
+    color: #222;
+}
+
+.site-title {
+    font-size: 2rem;
+    text-align: center;
+    margin: 1rem 0;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    background-color: #2c3e50;
+    padding: 1rem;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.skill-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+.skill-card {
+    width: 32%;
+    padding: 1.25rem;
+    border: 1px solid #ccc;
+    text-align: center;
+    background-color: #f9f9f9;
+}
